@@ -18,11 +18,11 @@ Passionate about building modern websites, learning new technologies, and creati
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=js,typescript,vite,react,nodejs,express"/>
+<img src="https://skillicons.dev/icons?i=js,typescript,vite,react,nextjs,python"/>
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,tailwind,python,nextjs"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgresql,tailwind"/>
 
 <br>
 
