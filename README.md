@@ -22,7 +22,7 @@ Passionate about building modern websites, learning new technologies, and creati
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,git,github"/>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql"/>
 
 <br>
 
