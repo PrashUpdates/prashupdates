@@ -26,7 +26,7 @@ Passionate about building modern websites, learning new technologies, and creati
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=tailwind,python"/>
+<img src="https://skillicons.dev/icons?i=tailwind,python,nextjs"/>
 
 </p>
 
