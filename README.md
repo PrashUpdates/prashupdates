@@ -45,7 +45,6 @@ Passionate about building modern websites, learning new technologies, and creati
 
 A subscription tracker that shows what your recurring payments really cost, and which ones you are paying for but not using.
 
-&nbsp;
 
 <p>
 <a href="https://github.com/akshayjha7/Silent-Spent">
