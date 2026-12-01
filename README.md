@@ -43,11 +43,11 @@ Passionate about building modern websites, learning new technologies, and creati
 
 ## 💧Silent Spend
 
-A responsive Netflix-inspired plan selection page built using **HTML, CSS & JavaScript**.
+A subscription tracker that shows what your recurring payments really cost, and which ones you are paying for but not using.
 
 <p>
-<a href="https://github.com/PrashUpdates/CLONES/blob/main/Netflix%20Premium/README.md">
-  <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-↗-EF4444?style=for-the-badge" alt="Explore Project">
+<a href="https://github.com/PrashUpdates/Silent-Spend">
+  <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-↗-87CEEB?style=for-the-badge" alt="Explore Project">
 </a>
 </p>
 
