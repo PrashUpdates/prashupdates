@@ -49,7 +49,7 @@ A subscription tracker that shows what your recurring payments really cost, and 
 <a href="https://github.com/akshayjha7/Silent-Spent">
   <img
     src="https://img.shields.io/badge/EXPLORE%20PROJECT-↗-87CEEB?style=for-the-badge"
-    height="45"
+    height="60"
     alt="Explore Project"
   >
 </a>
