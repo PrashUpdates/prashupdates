@@ -51,6 +51,8 @@ A responsive Netflix-inspired plan selection page built using **HTML, CSS & Java
 </a>
 </p>
 
+</table>
+
 
 
 ## 🌐 Let's Connect
