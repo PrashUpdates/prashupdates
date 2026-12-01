@@ -35,6 +35,23 @@ Passionate about building modern websites, learning new technologies, and creati
 
 
 
+## 🛸 Featured Projects
+
+<table>
+<tr>
+<td width="100%" valign="top">
+
+## 💧Silent Spend
+
+A responsive Netflix-inspired plan selection page built using **HTML, CSS & JavaScript**.
+
+<p>
+<a href="https://github.com/PrashUpdates/CLONES/blob/main/Netflix%20Premium/README.md">
+  <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-↗-EF4444?style=for-the-badge" alt="Explore Project">
+</a>
+</p>
+
+
 
 ## 🌐 Let's Connect
 
