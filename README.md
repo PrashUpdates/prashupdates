@@ -41,40 +41,21 @@ Passionate about building modern websites, learning new technologies, and creati
 <tr>
 <td width="100%" valign="top">
 
-## 💧Silent Spend
-
-A subscription tracker that shows what your recurring payments really cost, and which ones you are paying for but not using.
-
-<p>
-<a href="https://github.com/akshayjha7/Silent-Spend">
-  <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-↗-87CEEB?style=for-the-badge" alt="Explore Project">
-</a>
-</p>
-
-</table>
-
-&nbsp;
-
-
-## 🛸 Featured Projects
-
-<table>
-<tr>
-<td width="100%" valign="top">
-
 ## 💧 Silent Spend
 
 A subscription tracker that shows what your recurring payments really cost, and which ones you are paying for but not using.
 
 <p>
 <a href="https://github.com/akshayjha7/Silent-Spent">
-  <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-↗-87CEEB?style=for-the-badge" alt="Explore Project">
+  <img src="https://img.shields.io/badge/EXPLORE%40PROJECT-↗-87CEEB?style=for-the-badge" alt="Explore Project">
 </a>
 </p>
 
 </td>
 </tr>
 </table>
+
+&nbsp;
 
 ## 🌐 Let's Connect
 
