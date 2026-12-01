@@ -59,6 +59,7 @@ A subscription tracker that shows what your recurring payments really cost, and 
 </tr>
 
 &nbsp;
+&nbsp;
 
 </table>
 
